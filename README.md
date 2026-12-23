@@ -63,4 +63,4 @@ I'm a third-year Data Science undergraduate at SLIIT, Sri Lanka. I take messy, r
 
 ---
 
-Away from the keyboard, I play chess and host events as a compere. My rule for all of it: **Obsession > Talent.**
+Away from the keyboard, I play chess and host events as a compere. 
